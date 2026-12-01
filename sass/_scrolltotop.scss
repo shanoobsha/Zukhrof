@@ -1,0 +1,51 @@
+@media only screen and (max-width: 1023px) {
+    #scrolltotop_parent {
+      bottom: 25px !important;
+      right: 25px !important;
+    }
+  }
+  
+  #scrolltotop_parent {
+    cursor: pointer;
+    position: fixed;
+    bottom: 50px;
+    right: 84px;
+    z-index: 1002 !important;
+  }
+  #scrolltotop_parent span{
+    float: left; font-size: 12px;position: relative; top: 14px; letter-spacing: 2px; font-family: $font_lt; transform: rotate(-90deg); -webkit-transform: rotate(-90deg); color: #bdaf8e; line-height: 16px;
+  }
+  #scrolltotop_parent:hover {
+    opacity: 0.7;
+    transition: 0.1s;
+  }
+  
+  .scrolltotop_circle {
+    border-radius: 50%;
+  }
+  
+  .scrolltotop_round_corners {
+    border-radius: 5px;
+  }
+  
+  #scrolltotop_arrow {
+    background-color: $blue;
+    width: 98px;
+    height: 99px;
+    transform: skew(-13deg);
+    float: left;
+    position: relative;
+    &::after{
+        position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; background: url(../images/arrow-top.svg) no-repeat center;transform: skew(13deg);
+    }
+  }
+  
+  #scrolltotop_arrow:focus {
+    opacity: 0.7;
+    transition: 0.1s;
+  }
+  
+  .scrolltotop_hide_onload {
+    display: none;
+  }
+  

@@ -1,0 +1,678 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title> Zukhrof Real Estate</title>
+<meta name="format-detection" content="telephone=no"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<link href="sass/style.css" rel="stylesheet" type="text/css">
+<link href="css/aos.css" rel="stylesheet" type="text/css">
+<link href="css/slick-theme.css" rel="stylesheet" type="text/css">
+<link rel='stylesheet' href='css/animate.min.css'>
+<link rel='stylesheet' href='css/map-css.css'>
+<link rel='stylesheet' href='css/price-range.css'>
+<link rel="icon" href="images/favicon.png" type="image/png" sizes="32x32">
+
+</head>
+
+<body>
+    <div id="loader">
+    <div class="loader-slide">
+      <div class="preloader">
+        <div class="circ1"></div>
+        <div class="circ2"></div>
+        <div class="circ3"></div>
+        <div class="circ4"></div>
+      </div>
+    </div>
+  </div>
+
+<header>
+    <div class="wid">
+        <div class="logo">
+            <a href="index.html" title="Logo">
+                <img src="images/Logo-original.png" alt="logo">
+            </a>
+        </div>
+        <div class="hdRgt">
+            <div class="menuD">
+                <a href="#menu" id="nav-toggle" class="menu-link">
+                    <span></span>
+                </a>
+                <nav id="menu" class="menu">
+                    <ul class="level-01">   
+                        <li><a href="index.html" title="Home">Home</a></li>
+                        <li><a href="buy.html" title="BUY">BUY</a></li>
+                        <li><a href="rent.html" title="RENT">RENT</a></li>            
+                        <li class="menu-dropdown-icon mgMn">
+                            <a href="properties.html" title="PROPERTIES" >PROPERTIES</a>
+                            <!--<span class="has-subnav">▼</span>-->
+                            <!--<ul class="dropdown mg" aria-label="submenu ">
+                                <li>
+                                  <div class="mnFb">
+                                  <a href="properties.html" class="mnPd">
+                                    <img src="images/rsd_prt.png" alt="Residential Properties">
+                                    <div class="ct">Residential</div>
+                                  </a>
+                                  </div>
+                                  <div class="mnFb">
+                                    <a href="properties_commercial.html" class="mnPd">
+                                      <img src="images/cm_prt.png" alt="Commercial Properties">
+                                      <div class="ct">Commercial</div>
+                                    </a>
+                                    </div>
+                                </li>
+                            </ul>-->
+                        </li>
+                        <li><a href="contact.html" title="SUPPORT">SUPPORT</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="hdrBtn">
+                <div class="lngSw">
+                  <a href="#" title="Arabic">AR</a>
+                </div>
+                <div class="prtMp">
+                    <a href="properties-on-map.html" title="Properties on Map">Properties on Map</a>
+                </div>
+                <div class="vrtTr">
+                    <a href="#" title="Virtual Tour"> Virtual Tour</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="srcBnr buy">
+    <div class="wid">
+        <div class="ttlc">
+            Search Real Estate for Rent in Qatar
+        </div>
+        <div class="srcB">
+            <div class="prtSr">
+                <input type="text" placeholder="Enter location, Property Type, etc">
+            </div>
+            <div class="lcSt">
+                <select class="lcT" name="Location">
+                    <option value="">Location</option>
+                    <option value="doha">Doha</option>
+                    <option value="al-khor">Al Khor</option>
+                    <option value="Dukhan">Dukhan</option>
+                    <option value="ras-laffan">Ras Laffan</option>
+                </select>
+            </div>
+            <div class="prtTp">
+                <select  class="lcT" name="Property-Type">
+                    <option value="1">All Types</option>
+                    <option value="2">Villa</option>
+                    <option value="3">Apartment</option>
+                    <option value="4">Flat</option>
+                </select>
+            </div>
+            <div class="bdrM">
+                <div class="ttl">Bed Rooms</div>
+                <label class="img_radio">
+                    <input type="radio" name="test" value="small" checked>
+                    <span>1</span>
+                  </label>
+                  
+                  <label class="img_radio">
+                    <input type="radio" name="test" value="big">
+                    <span>2</span>
+                  </label>
+                  <label class="img_radio">
+                    <input type="radio" name="test" value="big">
+                    <span>3</span>
+                  </label>
+                  <label class="img_radio">
+                    <input type="radio" name="test" value="big">
+                    <span>4</span>
+                  </label>
+                  <label class="img_radio">
+                    <input type="radio" name="test" value="big">
+                    <span>5</span>
+                  </label>
+                  <label class="img_radio">
+                    <input type="radio" name="test" value="big">
+                    <span>6</span>
+                  </label>
+                  <label class="img_radio">
+                    <input type="radio" name="test" value="big">
+                    <span>7</span>
+                  </label>
+                  <label class="img_radio">
+                    <input type="radio" name="test" value="big">
+                    <span>8</span>
+                  </label>
+            </div>
+            <div class="bath">
+                <select class="lcT" name="Bath-Rooms">
+                    <option value="1">1 Baths</option>
+                    <option value="2">2 Baths</option>
+                    <option value="3">3 Baths</option>
+                    <option value="4">4 Baths</option>
+                </select>
+            </div>
+            <div  class="prpSc">
+                <select class="lcT" name="Purpose">
+                    <option value="1">Business</option>
+                    <option value="2">Rent</option>
+                </select>
+            </div>
+            <div class="prSc">
+                <div class="ttl">Price (QAR)</div>
+                <div id="slider-range"></div>
+                <div class="lft"><strong>Min:</strong> <span id="slider-range-value1"></span></div>
+                <div class="rgt"><strong>Max:</strong> <span id="slider-range-value2"></span></div>
+                <form>
+                    <input type="hidden" name="min-value" value="">
+                    <input type="hidden" name="max-value" value="">
+                </form>
+            </div>
+            <div class="nrBy">
+                <select  class="lcT" name="near-by">
+                    <option value="1">School</option>
+                    <option value="2">College</option>
+                    <option value="3">Metro</option>
+                    <option value="4">Beach</option>
+                </select>
+            </div>
+            <div class="yrSlct">
+                <select  class="lcT" name="Year">
+                    <option value="1">Less Than 1 year</option>
+                    <option value="2">Less Than 2 year</option>
+                    <option value="3">Less Than 3 year</option>
+                    <option value="4">Less Than 4 year</option>
+                </select>
+            </div>
+            <div class="mltSt">
+                    <div class="form-group">
+                      <input class="custom-checkbox" type="checkbox" id="chkbx_1" value="1" >
+                      <label for="chkbx_1">
+                      <span></span> Furnitured
+                    </label>
+                    </div>
+                    <div class="form-group">
+                      <input class="custom-checkbox" type="checkbox" id="chkbx_2" value="1">
+                      <label for="chkbx_2">
+                      <span></span> Parking
+                    </label>
+                    </div>
+                    <div class="form-group">
+                      <input class="custom-checkbox" type="checkbox" id="chkbx_3" value="1">
+                      <label for="chkbx_3">
+                      <span></span> Parking
+                    </label>
+                    </div>
+                    <button id="toggle">+</button>
+                    <div id="content">
+                        <div class="form-group">
+                            <input class="custom-checkbox" type="checkbox" id="chkbx_4" value="1">
+                            <label for="chkbx_4">
+                            <span></span> Gym
+                          </label>
+                          </div>
+                          <div class="form-group">
+                            <input class="custom-checkbox" type="checkbox" id="chkbx_5" value="1">
+                            <label for="chkbx_5">
+                            <span></span> Parking
+                          </label>
+                        </div>
+                    </div>
+            </div>
+            <div class="srBtn">
+                <button>SEARCH</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="ppTBy">
+    <div class="lstPr">
+        <div class="spwid">
+            <div class="cntbx">
+                <a href="property-detail.html" class="ctScb">
+                    <div class="prtimg">
+                        <img src="images/featured-properties_01.jpg" alt="featured-properties">
+                    </div>
+                    <div class="ctnS">
+                        
+                        <div class="prtTyp">Luxury Apartment</div>
+                        <div class="prtNm">2992 Barnes Ave</div>
+                        <div class="lact">Al Kheesa</div>
+                        <div class="rtBx">4500 <span>QAR</span> </div>
+                        <div class="bdBt">
+                            <div class="btD"> 1</div>
+                            <div class="bdS"> 2</div>
+                        </div>
+                    </div>
+                </a>
+                    
+            </div>
+            <div class="cntbx">
+                <a href="property-detail.html" class="ctScb">
+                    <div class="prtimg">
+                        <img src="images/featured-properties_02.jpg" alt="featured-properties">
+                    </div>
+                    <div class="ctnS">
+                        
+                        <div class="prtTyp">Luxury Apartment</div>
+                        <div class="prtNm">Properties Name</div>
+                        <div class="lact">Al Kheesa</div>
+                        <div class="rtBx">4500 <span>QAR</span> </div>
+                        <div class="bdBt">
+                            <div class="btD"> 1</div>
+                            <div class="bdS"> 2</div>
+                        </div>
+                    </div>
+                </a>
+                    
+            </div>
+            <div class="cntbx">
+                <a href="property-detail.html" class="ctScb">
+                    <div class="prtimg">
+                        <img src="images/featured-properties_03.jpg" alt="featured-properties">
+                    </div>
+                    <div class="ctnS">
+                        
+                        <div class="prtTyp">Luxury Apartment</div>
+                        <div class="prtNm">Properties Name</div>
+                        <div class="lact">Al Kheesa</div>
+                        <div class="rtBx">4500 <span>QAR</span> </div>
+                        <div class="bdBt">
+                            <div class="btD"> 1</div>
+                            <div class="bdS"> 2</div>
+                        </div>
+                    </div>
+                </a>
+                    
+            </div>
+            <div class="cntbx">
+                <a href="property-detail.html" class="ctScb">
+                    <div class="prtimg">
+                        <img src="images/featured-properties_02.jpg" alt="featured-properties">
+                    </div>
+                    <div class="ctnS">
+                        
+                        <div class="prtTyp">Luxury Apartment</div>
+                        <div class="prtNm">Properties Name</div>
+                        <div class="lact">Al Kheesa</div>
+                        <div class="rtBx">4500 <span>QAR</span> </div>
+                        <div class="bdBt">
+                            <div class="btD"> 1</div>
+                            <div class="bdS"> 2</div>
+                        </div>
+                    </div>
+                </a>
+                    
+            </div>
+            <div class="cntbx">
+                <a href="property-detail.html" class="ctScb">
+                    <div class="prtimg">
+                        <img src="images/featured-properties_01.jpg" alt="featured-properties">
+                    </div>
+                    <div class="ctnS">
+                        
+                        <div class="prtTyp">Luxury Apartment</div>
+                        <div class="prtNm">Properties Name</div>
+                        <div class="lact">Al Kheesa</div>
+                        <div class="rtBx">4500 <span>QAR</span> </div>
+                        <div class="bdBt">
+                            <div class="btD"> 1</div>
+                            <div class="bdS"> 2</div>
+                        </div>
+                    </div>
+                </a>
+                    
+            </div>
+            <div class="cntbx">
+                <a href="property-detail.html" class="ctScb">
+                    <div class="prtimg">
+                        <img src="images/featured-properties_02.jpg" alt="featured-properties">
+                    </div>
+                    <div class="ctnS">
+                        
+                        <div class="prtTyp">Luxury Apartment</div>
+                        <div class="prtNm">Properties Name</div>
+                        <div class="lact">Al Kheesa</div>
+                        <div class="rtBx">4500 <span>QAR</span> </div>
+                        <div class="bdBt">
+                            <div class="btD"> 1</div>
+                            <div class="bdS"> 2</div>
+                        </div>
+                    </div>
+                </a>
+                    
+            </div>
+            <div class="cntbx">
+                <a href="property-detail.html" class="ctScb">
+                    <div class="prtimg">
+                        <img src="images/featured-properties_03.jpg" alt="featured-properties">
+                    </div>
+                    <div class="ctnS">
+                        
+                        <div class="prtTyp">Luxury Apartment</div>
+                        <div class="prtNm">Properties Name</div>
+                        <div class="lact">Al Kheesa</div>
+                        <div class="rtBx">4500 <span>QAR</span> </div>
+                        <div class="bdBt">
+                            <div class="btD"> 1</div>
+                            <div class="bdS"> 2</div>
+                        </div>
+                    </div>
+                </a>
+                    
+            </div>
+            <div class="cntbx">
+                <a href="property-detail.html" class="ctScb">
+                    <div class="prtimg">
+                        <img src="images/featured-properties_02.jpg" alt="featured-properties">
+                    </div>
+                    <div class="ctnS">
+                        
+                        <div class="prtTyp">Luxury Apartment</div>
+                        <div class="prtNm">Properties Name</div>
+                        <div class="lact">Al Kheesa</div>
+                        <div class="rtBx">4500 <span>QAR</span> </div>
+                        <div class="bdBt">
+                            <div class="btD"> 1</div>
+                            <div class="bdS"> 2</div>
+                        </div>
+                    </div>
+                </a>
+                    
+            </div>
+            <div class="cntbx">
+                <a href="property-detail.html" class="ctScb">
+                    <div class="prtimg">
+                        <img src="images/featured-properties_01.jpg" alt="featured-properties">
+                    </div>
+                    <div class="ctnS">
+                        
+                        <div class="prtTyp">Luxury Apartment</div>
+                        <div class="prtNm">Properties Name</div>
+                        <div class="lact">Al Kheesa</div>
+                        <div class="rtBx">4500 <span>QAR</span> </div>
+                        <div class="bdBt">
+                            <div class="btD"> 1</div>
+                            <div class="bdS"> 2</div>
+                        </div>
+                    </div>
+                </a>
+                    
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer data-aos="fade-up" data-aos-delay="350">
+  <div class="frFrt">
+    <div class="wid">
+      <div class="prtls" data-aos="fade-up" data-aos-delay="400">
+        <div class="tt">Properties</div>
+        <ul>
+          <li><a href="property-list.html" title="Flats">Flats</a></li>
+          <li><a href="property-list.html" title="House">House</a></li>
+          <li><a href="property-list.html" title="Villas">Villas</a></li>
+          <li><a href="property-list.html" title="Rooms">Rooms</a></li>
+          <li><a href="property-list.html" title="Apartments">Apartments</a></li>
+          <li><a href="property-list.html" title="Commercial Properties">Commercial Properties</a></li>
+          <li><a href="property-list.html" title="Hotel Apartments">Hotel Apartments</a></li>
+          <li class="spL"><a href="properties.html" title="More">More</a></li>
+        </ul>
+      </div>
+      <div class="qkLnk" data-aos="fade-up" data-aos-delay="400">
+        <div class="tt">Quick Links</div>
+        <ul>
+          <li><a href="property-list.html" title="Find Properties">Find Properties</a></li>
+          <li><a href="contact.html" title="Contact">Contact</a></li>
+          <li><a href="#" title="Help Center">Help Center</a></li>
+          <li><a href="about.html" title="About">About</a></li>
+        </ul>
+      </div>
+      <div class="scl" data-aos="fade-up" data-aos-delay="400">
+        <div class="tt">Socials</div>
+        <ul>
+          <li><a href="#" target="_blank" title="Instagram">Instagram</a></li>
+          <li><a href="" target="_blank" title="Twitter">Twitter</a></li>
+          <li><a href="" target="_blank" title="Facebook">Facebook</a></li>
+          <li><a href="" target="_blank" title="Pinterest">Pinterest</a></li>
+        </ul>
+      </div>
+      <div class="dldP" data-aos="fade-up" data-aos-delay="400">
+        <div class="tt">Download Our APP</div>
+        <p>Automated Maintenance management app for your maintenance support</p>
+        <ul>
+          <li><a href=""><img src="images/app-store.svg" alt="AppStore"></a></li>
+          <li><a href=""><img src="images/google-play.svg" alt="googleplay"></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="cpFtr">
+    <div class="wid">
+      <ul class="lftS">
+        <li class="mlS"><a href="mailto:marketing@zukhrofrealestate.com">Email: marketing@zukhrofrealestate.com</a></li>
+        <li class="tlP"><a href="tel:(+974) 40403000">Phone: (+974) 40403000</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="fxdS">
+  <div class="wtsap">
+    <a href="https://api.whatsapp.com/send?phone=+974 121212" title="Whatsapp" target="_blank">
+        <img src="images/whatsapp.svg" alt="whatsapp">
+    </a>
+  </div>
+  <div class="tlks">
+    <a href="#" title="Talk to An Agent">
+      <div class="ic"><img src="images/customer-service.svg" alt="customer-service"> </div>
+    </a>
+  </div>
+</div>
+
+<div id="scrolltotop_parent" class="scrolltotop_hide_onload">
+  <div tabindex="0" id="scrolltotop_arrow">
+  </div>
+</div>
+
+<!-- Modal -->
+
+<!--<div class="modal" id="modal-name">
+        <div class="modal-sandbox"></div>
+        <div class="modal-box">
+            <div class="close-modal">&#10006;</div> 
+          <div class="modal-body">
+            <div class="tab_wrapper first_tab">
+                <ul class="tab_list aos-item" data-aos="fade-up" data-aos-delay="400">
+                    <li class="active">Steel Erection & Fabrication</li>
+                    <li>General maintenance</li>
+                </ul>
+                <div class="content_wrapper aos-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="tab_content active">
+                        <div class="frmSc">
+                            <div class="frB">
+                                    <ul>
+                                        <li class="trd"><input type="text" placeholder="Your Name"></li>
+                                        <li class="ls"><button class="btnStl" type="submit">Submit</button></li>
+                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+              
+          </div>
+        </div>
+</div>  --->
+
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/script.js"></script>
+<script type="text/javascript" src="js/index.js"></script>
+<script src='https://maps.googleapis.com/maps/api/js?key=AIzaSyD99D_NY4eOM9ZYs5ea5jl59K9Xi3Dp_dg'></script>
+<script type="text/javascript" src="js/map-js.js"></script>
+<script type="text/javascript" src="js/scrolltotop.js"></script>
+<script type="text/javascript" src="js/price-range.js"></script>
+<script type="text/javascript" src="js/fresco.js"></script>
+<script>
+        $(".modal-trigger").click(function(e){
+          e.preventDefault();
+          dataModal = $(this).attr("data-modal");
+          $("#" + dataModal).css({"display":"block"});
+          // $("body").css({"overflow-y": "hidden"}); //Prevent double scrollbar.
+        });
+        
+        $(".close-modal, .modal-sandbox").click(function(){
+          $(".modal").css({"display":"none"});
+          // $("body").css({"overflow-y": "auto"}); //Prevent double scrollbar.
+        });
+</script>
+<script src="js/slick.js" type="text/javascript" charset="utf-8"></script>
+<script type="text/javascript">
+  $(document).on('ready', function() {
+    $(".hrt-center-1").slick({
+        autoplay: true,
+        speed: 1300,
+        lazyLoad: 'progressive',
+        arrows: true,
+        dots: true
+    }).slickAnimation();
+
+  });
+</script>
+
+<script>
+function create_custom_dropdowns() {
+    $('select.lcT').each(function (i, select) {
+        if (!$(this).next().hasClass('dropdown-select')) {
+            $(this).after('<div class="dropdown-select wide ' + ($(this).attr('class') || '') + '" tabindex="0"><span class="current"></span><div class="list"><ul></ul></div></div>');
+            var dropdown = $(this).next();
+            var options = $(select).find('option');
+            var selected = $(this).find('option:selected');
+            dropdown.find('.current').html(selected.data('display-text') || selected.text());
+            options.each(function (j, o) {
+                var display = $(o).data('display-text') || '';
+                dropdown.find('ul').append('<li class="option ' + ($(o).is(':selected') ? 'selected' : '') + '" data-value="' + $(o).val() + '" data-display-text="' + display + '">' + $(o).text() + '</li>');
+            });
+        }
+    });
+
+    $('.dropdown-select ul').before('<div class="dd-search"><input id="txtSearchValue" autocomplete="off" onkeyup="filter()" class="dd-searchbox" type="text"></div>');
+}
+
+// Event listeners
+
+// Open/close
+$(document).on('click', '.dropdown-select', function (event) {
+    if($(event.target).hasClass('dd-searchbox')){
+        return;
+    }
+    $('.dropdown-select').not($(this)).removeClass('open');
+    $(this).toggleClass('open');
+    if ($(this).hasClass('open')) {
+        $(this).find('.option').attr('tabindex', 0);
+        $(this).find('.selected').focus();
+    } else {
+        $(this).find('.option').removeAttr('tabindex');
+        $(this).focus();
+    }
+});
+
+// Close when clicking outside
+$(document).on('click', function (event) {
+    if ($(event.target).closest('.dropdown-select').length === 0) {
+        $('.dropdown-select').removeClass('open');
+        $('.dropdown-select .option').removeAttr('tabindex');
+    }
+    event.stopPropagation();
+});
+
+function filter(){
+    var valThis = $('#txtSearchValue').val();
+    $('.dropdown-select ul > li').each(function(){
+     var text = $(this).text();
+        (text.toLowerCase().indexOf(valThis.toLowerCase()) > -1) ? $(this).show() : $(this).hide();         
+   });
+};
+// Search
+
+// Option click
+$(document).on('click', '.dropdown-select .option', function (event) {
+    $(this).closest('.list').find('.selected').removeClass('selected');
+    $(this).addClass('selected');
+    var text = $(this).data('display-text') || $(this).text();
+    $(this).closest('.dropdown-select').find('.current').text(text);
+    $(this).closest('.dropdown-select').prev('select').val($(this).data('value')).trigger('change');
+});
+
+// Keyboard events
+$(document).on('keydown', '.dropdown-select', function (event) {
+    var focused_option = $($(this).find('.list .option:focus')[0] || $(this).find('.list .option.selected')[0]);
+    // Space or Enter
+    //if (event.keyCode == 32 || event.keyCode == 13) {
+    if (event.keyCode == 13) {
+        if ($(this).hasClass('open')) {
+            focused_option.trigger('click');
+        } else {
+            $(this).trigger('click');
+        }
+        return false;
+        // Down
+    } else if (event.keyCode == 40) {
+        if (!$(this).hasClass('open')) {
+            $(this).trigger('click');
+        } else {
+            focused_option.next().focus();
+        }
+        return false;
+        // Up
+    } else if (event.keyCode == 38) {
+        if (!$(this).hasClass('open')) {
+            $(this).trigger('click');
+        } else {
+            var focused_option = $($(this).find('.list .option:focus')[0] || $(this).find('.list .option.selected')[0]);
+            focused_option.prev().focus();
+        }
+        return false;
+        // Esc
+    } else if (event.keyCode == 27) {
+        if ($(this).hasClass('open')) {
+            $(this).trigger('click');
+        }
+        return false;
+    }
+});
+
+$(document).ready(function () {
+    create_custom_dropdowns();
+});
+</script>
+
+<script src='js/slick-animation.min.js'></script>
+<script>
+$(window).on('load', function(){
+    $('.loader-slide').addClass('open');
+});
+</script>
+
+<script>
+    var toggle  = document.getElementById("toggle");
+    var content = document.getElementById("content");
+    
+    toggle.addEventListener("click", function() {
+      content.style.display = (content.dataset.toggled ^= 1) ? "block" : "none";
+    });
+</script>
+
+<script type="text/javascript" src="js/aos.js"></script>
+    <script>
+      AOS.init({
+        easing: 'ease-in-out-sine'
+      });
+    </script>
+
+</body>
+</html>
